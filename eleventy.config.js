@@ -28,6 +28,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("src/_data/");
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+
+  // Fichiers de validation Google Search Console (src/google*.html) : copiés
+  // tels quels, car Google les attend à leur adresse exacte, en .html.
+  eleventyConfig.ignores.add("src/google*.html");
+  eleventyConfig.addPassthroughCopy({ "src/google*.html": "." });
+
   for (const police of [
     "archivo/files/archivo-latin-wdth-normal.woff2",
     "source-serif-4/files/source-serif-4-latin-wght-normal.woff2",

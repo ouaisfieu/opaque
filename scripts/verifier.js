@@ -54,6 +54,13 @@ for (const e of [...lire("chronologie"), ...lire("pratiques")]) {
   if (!sources[e.source]) erreurs.push(`source inconnue « ${e.source} » (${e.nom || e.texte})`);
 }
 
+for (const f of fs.readdirSync("src").filter((f) => /^google.*\.html$/.test(f))) {
+  const copie = path.join(racine, f);
+  if (!fs.existsSync(copie) || !fs.readFileSync(copie).equals(fs.readFileSync(path.join("src", f)))) {
+    erreurs.push(`${f} : fichier de validation Google absent ou modifié dans le site construit`);
+  }
+}
+
 const texte = fs
   .readdirSync("src", { recursive: true })
   .map(String)

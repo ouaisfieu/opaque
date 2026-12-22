@@ -1,0 +1,39 @@
+---
+layout: base.njk
+---
+<section class="bande une">
+<div>
+<h1>Plus la pièce est petite, moins elle laisse de traces</h1>
+<p class="chapo">En Belgique, de grandes décisions se prennent là où aucun texte ne prévoit de réunion. Opaque enquête sur ces lieux, documents à l'appui.</p>
+<p><a class="bouton" href="/enquetes/kern/">Lire l'enquête sur le kern</a></p>
+</div>
+{% plan %}
+</section>
+
+<section class="bande fait">
+<h2>Même la révision de la Constitution commence ainsi</h2>
+<p>Le 17 décembre 2026, Bart De Wever annonce à la Chambre que la liste des articles de la Constitution à ouvrir à révision se prépare dans un groupe de travail intercabinets. Une réunion sans statut écrit le premier jet de ce qui peut changer le texte suprême.</p>
+<p><a href="/enquetes/budget-hors-institutions/">Suivre la crise, réunion par réunion</a></p>
+</section>
+
+<section class="bande" aria-labelledby="titre-enquetes">
+<h2 id="titre-enquetes">Les enquêtes</h2>
+{% include "liste.njk" %}
+</section>
+
+<section class="bande lilas" aria-labelledby="titre-statuts">
+<h2 id="titre-statuts">Informel ne veut pas dire illégal</h2>
+<p class="chapo">Certaines pratiques non écrites sont de vraies règles, qu'un juge fait respecter. D'autres ne reposent sur rien. Les confondre affaiblirait la critique.</p>
+<div class="statuts">
+{% for s in [["texte", "Prévu par un texte"], ["coutume", "Coutume"], ["informel", "Sans aucun texte"]] %}
+<div class="{{ s[0] }}"><h3>{{ s[1] }}</h3><ul>{% for p in pratiques | ou("statut", s[0]) %}<li>{{ p.nom }}</li>{% endfor %}</ul></div>
+{% endfor %}
+</div>
+<p><a href="/qui-decide/">Voir qui décide, et qui en répond</a></p>
+</section>
+
+<section class="bande corail">
+<h2>Vous avez le droit de demander</h2>
+<p class="chapo">L'article 32 de la Constitution vous permet de consulter les documents administratifs. Cinq demandes sont prêtes à envoyer, sur les prisons, le nucléaire, la défense, les niches fiscales et la commission d'accès.</p>
+<p><a class="bouton" href="/agir/">Rédiger une demande</a></p>
+</section>

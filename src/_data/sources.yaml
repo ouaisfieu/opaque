@@ -1,0 +1,405 @@
+# nature : officiel | recherche | presse | association
+# lecture :
+#   relu     page rouverte et confrontée au texte le 22 décembre 2026
+#   partiel  lue en partie seulement (article payant, document tronqué)
+#   repris   lue lors de l'enquête préparatoire, pas rouverte avant la mise en ligne
+#   indirect non consultée : le chiffre vient d'un document qui la cite
+
+constitution:
+  titre: Constitution belge, texte coordonné
+  editeur: Sénat
+  url: https://senate.be/doc/20250625_CONSTITUTION.pdf
+  nature: officiel
+  lecture: partiel
+loi-2024:
+  titre: Loi du 12 mai 2024 modifiant la loi relative à la publicité de l'administration
+  editeur: Moniteur belge, via etaamb
+  url: https://etaamb.openjustice.be/fr/loi-du-12-mai-2024_n2024005354.html
+  nature: officiel
+  lecture: relu
+ar-2001:
+  titre: Arrêté royal du 19 juillet 2001 sur les organes stratégiques
+  editeur: Moniteur belge, via etaamb
+  url: https://etaamb.openjustice.be/fr/arrete-royal-du-19-juillet-2001_n2001002087.html
+  nature: officiel
+  lecture: repris
+projet-3217:
+  titre: Projet de loi sur la publicité de l'administration, exposé des motifs (DOC 55 3217/001)
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/FLWB/PDF/55/3217/55K3217001.pdf
+  nature: officiel
+  lecture: partiel
+rapport-3217:
+  titre: Projet de loi sur la publicité de l'administration, rapport de commission (DOC 55 3217/006)
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/doc/FLWB/pdf/55/3217/55K3217006.pdf
+  nature: officiel
+  lecture: partiel
+notifications:
+  titre: Fiche sur le Conseil des ministres
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_19_00.pdf
+  nature: officiel
+  lecture: repris
+cada-2025:
+  titre: Rapport annuel 2025 de la section publicité de l'administration
+  editeur: Commission fédérale d'accès aux documents administratifs
+  url: https://www.documentsadministratifs.be/sites/default/files/documents/fr/commissions/publicite/rapports-annuels/rapport-annuel-CADA-2025.pdf
+  nature: officiel
+  lecture: relu
+cada-051:
+  titre: Avis 2026-051 du 2 mars 2026
+  editeur: Commission fédérale d'accès aux documents administratifs
+  url: https://www.ibz.rrn.fgov.be/sites/default/files/documents/fr/commissions/publicite/2026/avis-cada-2026-051.pdf
+  nature: officiel
+  lecture: relu
+cada-104:
+  titre: Avis 2026-104 du 22 mai 2026
+  editeur: Commission fédérale d'accès aux documents administratifs
+  url: https://www.ibz.rrn.fgov.be/sites/default/files/documents/fr/commissions/publicite/2026/avis-cada-2026-104.pdf
+  nature: officiel
+  lecture: relu
+cada-133:
+  titre: Avis 2026-133
+  editeur: Commission fédérale d'accès aux documents administratifs
+  url: https://www.rijksregister.fgov.be/sites/default/files/documents/fr/commissions/publicite/2026/avis-cada-2026-133.pdf
+  nature: officiel
+  lecture: repris
+cada-fwb:
+  titre: Rapport annuel 2025
+  editeur: Commission d'accès aux documents administratifs de la Fédération Wallonie-Bruxelles
+  url: https://cada.cfwb.be/fileadmin/sites/cada/uploads/documents/Rapports_annuels/CADA_rapport_annuel_2025.pdf
+  nature: officiel
+  lecture: relu
+apd-01-2026:
+  titre: Avis 01/2026 sur la publicité de l'administration
+  editeur: Autorité de protection des données
+  url: https://www.autoriteprotectiondonnees.be/publications/avis-n0-01-2026.pdf
+  nature: officiel
+  lecture: repris
+budget-2026:
+  titre: Budget 2026, observations de la Cour des comptes et débats (DOC 56 1279/006)
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/doc/FLWB/pdf/56/1279/56K1279006.pdf
+  nature: officiel
+  lecture: partiel
+inventaire-fiscal:
+  titre: Inventaire 2024 des exonérations, abattements et réductions qui influencent les recettes de l'État (DOC 56 1279/002)
+  editeur: Chambre des représentants
+  url: https://www.dekamer.be/FLWB/PDF/56/1279/56K1279002.pdf
+  nature: officiel
+  lecture: partiel
+credits-2027:
+  titre: Crédits provisoires 2027, avis de la Cour des comptes (DOC 56 1912/003)
+  editeur: Chambre des représentants
+  url: https://www.dekamer.be/FLWB/PDF/56/1912/56K1912003.pdf
+  nature: officiel
+  lecture: partiel
+credits-2027-projet:
+  titre: Projet de loi de crédits provisoires 2027 (DOC 56 1912/001)
+  editeur: Chambre des représentants
+  url: https://www.dekamer.be/FLWB/PDF/56/1912/56K1912001.pdf
+  nature: officiel
+  lecture: repris
+precis-budget:
+  titre: Précis du budget, édition 2014
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/kvvcr/pdf_sections/publications/budget/precis_budget.pdf
+  nature: officiel
+  lecture: repris
+dotation:
+  titre: Financement des partis politiques, règles de base
+  editeur: Chambre des représentants
+  url: https://www.lachambre.be/kvvcr/pdf_sections/depute/dotation.pdf
+  nature: officiel
+  lecture: relu
+cedh-mv:
+  titre: Arrêt M.V. et autres c. Belgique, 9 avril 2026 (requête 52836/22 et trois autres)
+  editeur: Cour européenne des droits de l'homme, via l'ADDE
+  url: http://adde.be/wp-content/uploads/2026/04/CEDH-MV-c.-Belgique-n5286.22-accueil-art.-3-cedh.pdf
+  nature: officiel
+  lecture: relu
+myria-2026:
+  titre: Communication au Conseil de l'Europe sur l'exécution de l'arrêt Camara, juillet 2026
+  editeur: Myria et Institut fédéral des droits humains
+  url: https://www.myria.be/files/Rule_9_Camara_Myria-IFDH_2026.pdf
+  nature: officiel
+  lecture: relu
+greco-2025:
+  titre: Addendum au deuxième rapport de conformité, cinquième cycle (GrecoRC5(2025)22)
+  editeur: GRECO, Conseil de l'Europe
+  url: https://rm.coe.int/grecorc5-2025-22-final-fra-add-au-2e-rapport-de-conformite-belgique-pu/488029e010
+  nature: officiel
+  lecture: relu
+ue-etat-droit:
+  titre: Rapport 2026 sur l'état de droit, chapitre Belgique
+  editeur: Commission européenne
+  url: https://commission.europa.eu/document/download/24a9b587-6e2a-4078-b58d-65dabd1233b4_en?filename=Country%20chapter%20-%20Belgium%20-%20EN.pdf
+  nature: officiel
+  lecture: relu
+
+verdussen:
+  titre: Rapport provisoire Belgique sur les pratiques anticonstitutionnelles (Marc Verdussen)
+  editeur: Institut Louis Favoreu, Aix-Marseille Université
+  url: https://dice.univ-amu.fr/sites/default/files/2026-09/Rapport%20provisoire%20BELGIQUE.%20M.%20Verdussen.pdf
+  nature: recherche
+  lecture: relu
+crisp-vocabulaire:
+  titre: Comité ministériel restreint (kern)
+  editeur: CRISP, Vocabulaire politique
+  url: https://www.vocabulairepolitique.be/comite-ministeriel-restreint-kern/
+  nature: recherche
+  lecture: relu
+crisp-parti:
+  titre: Parti politique
+  editeur: CRISP, Vocabulaire politique
+  url: https://www.vocabulairepolitique.be/parti-politique/
+  nature: recherche
+  lecture: repris
+eraly:
+  titre: Les cabinets ministériels en Belgique (Alain Eraly et Marie Göransson, 2018)
+  editeur: Éthique publique, dépôt de l'ULB
+  url: https://dipot.ulb.ac.be/dspace/bitstream/2013/314952/3/20201202-ethiquepublique-Eraly-Goransson-2018.pdf
+  nature: recherche
+  lecture: relu
+cejg-affaires:
+  titre: Les affaires courantes, Focus 15
+  editeur: Centre d'études Jacques Georgin
+  url: https://www.cejg.be/wp-content/uploads/2020/11/Focus_CEG_15.pdf
+  nature: recherche
+  lecture: repris
+article-77:
+  titre: Le statut constitutionnel des partis politiques
+  editeur: Dépôt de l'ULB
+  url: https://dipot.ulb.ac.be/dspace/bitstream/2013/333567/3/apt2020_3p464.pdf
+  nature: recherche
+  lecture: repris
+kul-partis:
+  titre: L'argent des partis politiques, un état des lieux (octobre 2025)
+  editeur: KU Leuven
+  url: https://lirias.kuleuven.be/retrieve/0f975fdf-e23c-46aa-b712-c15f51557305
+  nature: recherche
+  lecture: indirect
+revue-politique:
+  titre: "Coupes dans les cabinets ministériels en Belgique francophone : juste un effet d'annonce ? (Arthur Meert)"
+  editeur: La Revue politique
+  url: https://www.revuepolitique.be/coupes-dans-les-cabinets-ministeriels-en-belgique-francophone-juste-un-effet-dannonce/
+  nature: recherche
+  lecture: relu
+
+parismatch-1221:
+  titre: Les experts gouvernementaux se concertent lundi sur une révision de la Constitution
+  editeur: Paris Match Belgique, 21 décembre 2026
+  url: https://www.parismatch.be/actualites/politique/2026/12/21/chute-du-gouvernement-les-experts-gouvernementaux-se-concertent-lundi-sur-une-revision-de-la-constitution-3ZTVXT6EJFCSXD3DDUTIZJR4YY/
+  nature: presse
+  lecture: relu
+libre-1217:
+  titre: Bart De Wever ouvre la voie vers des élections anticipées
+  editeur: La Libre, 17 décembre 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/12/17/bart-de-wever-ouvre-la-voie-vers-des-elections-anticipees-mais-garde-un-tout-petit-espoir-de-relancer-larizona-GEJMYWNGUVFS5B5473KA55DRZQ/
+  nature: presse
+  lecture: partiel
+rtbf-crise:
+  titre: "Démission refusée, conclave raté, démission acceptée : comment en est-on arrivé là ?"
+  editeur: RTBF, 18 décembre 2026
+  url: https://www.rtbf.be/article/crise-gouvernementale-demission-refuse-conclave-rate-demission-accepte-et-le-flou-comment-en-est-on-arrive-la-11831790
+  nature: presse
+  lecture: relu
+rtbf-1215:
+  titre: La majorité écarte la demande de l'opposition d'entendre le Premier ministre
+  editeur: RTBF, 15 décembre 2026
+  url: https://www.rtbf.be/article/crise-gouvernementale-la-majorite-ecarte-la-demande-de-l-opposition-d-entendre-le-premier-ministre-a-la-chambre-11830019
+  nature: presse
+  lecture: relu
+avenir-1207:
+  titre: Le conclave budgétaire se déroule au Lambermont avec les présidents de partis
+  editeur: L'Avenir, 7 décembre 2026
+  url: https://www.lavenir.net/actu/belgique/politique/2026/12/07/crise-gouvernementale-le-conclave-budgetaire-se-deroule-au-lambermont-avec-les-presidents-de-partis-JW4AF7ZOOVEJZPXHD2K542U4KI/
+  nature: presse
+  lecture: relu
+avenir-1211:
+  titre: "Incroyable scénario à la Chambre : l'Arizona échoue à soutenir Annelies Verlinden"
+  editeur: L'Avenir, 11 décembre 2026
+  url: https://www.lavenir.net/actu/belgique/politique/2026/12/11/incroyable-scenario-a-la-chambre-sans-georges-louis-bouchez-larizona-echoue-a-soutenir-annelies-verlinden-TR4K57M6ZZDMRAUZFMSBCG725M/
+  nature: presse
+  lecture: relu
+avenir-bnb:
+  titre: Les finances publiques suivent une trajectoire insoutenable, selon le gouverneur de la Banque nationale
+  editeur: L'Avenir, 18 décembre 2026
+  url: https://www.lavenir.net/actu/belgique/2026/12/18/les-finances-publiques-suivent-une-trajectoire-insoutenable-en-belgique-selon-le-gouverneur-de-la-banque-nationale-de-belgique-5DXODLN2NZEVBPBODTJ72QUIBU/
+  nature: presse
+  lecture: relu
+libre-1013:
+  titre: "Budget fédéral : la séance plénière tourne court"
+  editeur: La Libre, 13 octobre 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/10/13/budget-federal-la-seance-pleniere-tourne-court-aucun-elu-de-la-majorite-na-pris-la-parole-EFZYBJT2NBFDFLQQMIOBXUAZEY/
+  nature: presse
+  lecture: repris
+21news-kern:
+  titre: Après l'échec du kern, De Wever joue sa dernière carte avec les présidents
+  editeur: 21News, 23 novembre 2026
+  url: https://www.21news.be/apres-lechec-du-kern-de-wever-joue-sa-derniere-carte-avec-les-presidents-de-larizona/
+  nature: presse
+  lecture: relu
+bx1-douziemes:
+  titre: La Chambre adopte la première tranche de douzièmes provisoires pour 2027
+  editeur: BX1, 17 décembre 2026
+  url: https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/
+  nature: presse
+  lecture: relu
+rtbf-budget-2026:
+  titre: La Chambre adopte le budget 2026
+  editeur: RTBF, 19 mars 2026
+  url: https://www.rtbf.be/article/budget-federal-la-chambre-adopte-le-budget-2026-le-controle-budgetaire-deja-annonce-11697213
+  nature: presse
+  lecture: repris
+libre-kern:
+  titre: Le Conseil des ministres, une coquille vide ?
+  editeur: La Libre, 26 août 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/
+  nature: presse
+  lecture: relu
+dh-presidents:
+  titre: "« Notre pays est devenu la République des présidents de parti »"
+  editeur: La DH, 14 décembre 2026
+  url: https://www.dhnet.be/actu/belgique/2026/12/14/notre-pays-est-devenu-la-republique-des-presidents-de-parti-suite-a-la-chute-de-larizona-faut-il-reduire-lomnipotence-des-presidents-de-parti-CKQSLMSOIJBHDA2VCOIVENLBUQ/
+  nature: presse
+  lecture: relu
+cumuleo-libre:
+  titre: Transparence du gouvernement fédéral, entretien avec Christophe Van Gheluwe
+  editeur: La Libre, 11 avril 2023
+  url: https://www.lalibre.be/belgique/politique-belge/2023/04/11/transparence-du-gouvernement-federal-visiblement-il-y-a-des-choses-qui-ne-doivent-pas-etre-sues-par-la-population-UOIKDMWAJFBVDGOCUR3A3ESMJE/
+  nature: presse
+  lecture: repris
+rtbf-prisons:
+  titre: "Surpopulation carcérale : l'État sur le banc des condamnés"
+  editeur: RTBF, septembre 2026
+  url: https://www.rtbf.be/article/surpopulation-carcerale-l-etat-sur-le-banc-des-condamnes-11792750
+  nature: presse
+  lecture: relu
+dh-prisons:
+  titre: L'État belge accumule des astreintes, près de 300 millions d'euros impayés
+  editeur: La DH, 20 avril 2026
+  url: https://www.dhnet.be/actu/belgique/2026/04/20/surpopulation-carcerale-letat-belge-accumule-des-astreintes-pres-de-300-millions-deuros-impayes-AOFOLYUYDBHGTIT4IZDHECQR3E/
+  nature: presse
+  lecture: relu
+vrt-gand:
+  titre: La justice contraint l'État belge à réduire la surpopulation à la prison de Gand, endéans 6 mois
+  editeur: VRT, 11 septembre 2026
+  url: https://www.vrt.be/vrtnws/fr/2026/09/11/la-justice-gantoise-contraint-l-etat-belge-a-reduire-la-surpopul/
+  nature: presse
+  lecture: partiel
+hugon-prisons:
+  titre: Les astreintes liées à la surpopulation carcérale, question parlementaire et réponse de la ministre
+  editeur: Claire Hugon, députée Ecolo-Groen, 25 février 2026
+  url: https://clairehugon.be/2026/02/25/les-astreintes-liees-a-la-surpopulation-carcerale/
+  nature: officiel
+  lecture: relu
+nva-fedasil:
+  titre: Les condamnations à des astreintes visant Fedasil ont été divisées par deux
+  editeur: N-VA
+  url: https://francais.n-va.be/actualite/les-condamnations-a-des-astreintes-visant-fedasil-ont-ete-divisees-par-deux-sous-la
+  nature: association
+  lecture: repris
+pmag-partis:
+  titre: "Partis politiques : 108,7 millions d'euros dans les caisses (en néerlandais)"
+  editeur: P-Magazine
+  url: https://p-magazine.com/nl/articles/iedereen-besparen-behalve-de-politici-er-vloeide-1087-miljoen-euro-belastinggeld-naar-de-partijkassen
+  nature: presse
+  lecture: relu
+21news-partis:
+  titre: Les partis politiques ont reçu 86,5 millions d'euros de dotation en 2025
+  editeur: 21News
+  url: https://www.21news.be/les-partis-politiques-ont-recu-865-millions-deuros-de-dotation-en-2025/
+  nature: presse
+  lecture: relu
+rtbf-partis:
+  titre: Le financement des partis politiques reste fixé et contrôlé par les partis
+  editeur: RTBF, 2021
+  url: https://rtbf.be/info/belgique/detail_le-financement-des-partis-politiques-reste-fixe-et-controle-par-les-partis?id=10789264
+  nature: presse
+  lecture: repris
+rtbf-nominations:
+  titre: Le grand troc des nominations à la tête des entreprises publiques
+  editeur: RTBF, 24 décembre 2025
+  url: https://www.rtbf.be/article/le-grand-troc-des-nominations-a-la-tete-des-entreprises-publiques-11653070
+  nature: presse
+  lecture: relu
+guberna-sfpim:
+  titre: "Présidence de la SFPIM : le problème, c'est le carrousel des nominations (tribune de Sandra Gobert, GUBERNA)"
+  editeur: Business AM, 4 avril 2026
+  url: https://fr.businessam.be/presidence-de-la-sfpim-le-probleme-nest-pas-miller-cest-le-carrousel-des-nominations
+  nature: presse
+  lecture: relu
+bx1-cabinets:
+  titre: "Cabinets ministériels réduits de 10 % : promesse non tenue à la Fédération Wallonie-Bruxelles"
+  editeur: BX1, 11 mars 2025
+  url: https://bx1.be/categories/news/cabinets-ministeriels-reduits-de-10-promesse-non-tenue-a-la-federation-wallonie-bruxelles/
+  nature: presse
+  lecture: relu
+libre-cahier:
+  titre: La Cour des comptes épingle le budget 2025 et pointe des incertitudes pour l'avenir
+  editeur: La Libre, 27 novembre 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/11/27/la-cour-des-comptes-epingle-le-budget-2025-et-pointe-des-incertitudes-pour-lavenir-IE2H4RPUCBFWDDKCEWXUH4FFGA/
+  nature: presse
+  lecture: relu
+libre-comptes:
+  titre: La Cour des comptes émet une opinion défavorable sur les comptes 2025 du fédéral
+  editeur: La Libre, 4 décembre 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/12/04/la-cour-des-comptes-emet-une-opinion-defavorable-sur-les-comptes-2025-du-federal-MX4JIEOJPNESJFTXQ4NEV6SMZI/
+  nature: presse
+  lecture: relu
+libre-defense:
+  titre: Plus d'un milliard d'euros par an de dépenses militaires belges proviennent des avoirs russes gelés
+  editeur: La Libre, 21 février 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/02/21/plus-dun-milliard-deuros-par-an-de-depenses-militaires-belges-proviennent-des-avoirs-russes-geles-MWSNIBI2LZD4LCU5ODKNEFY6XI/
+  nature: presse
+  lecture: relu
+libre-monitoring:
+  titre: Les dépenses en défense n'atteignent pas les 2 % du PIB promis à l'OTAN
+  editeur: La Libre, 6 juillet 2026
+  url: https://www.lalibre.be/belgique/politique-belge/2026/07/06/comite-de-monitoring-les-depenses-en-defense-natteignent-pas-les-2-du-pib-promis-par-la-belgique-a-lotan-VI7EKQX2VNHAREISN2O5SM5I6Q/
+  nature: presse
+  lecture: relu
+libre-engie-mai:
+  titre: "Rachat du nucléaire d'Engie : les grandes questions d'un dossier explosif"
+  editeur: La Libre, 1er mai 2026
+  url: https://www.lalibre.be/economie/conjoncture/2026/05/01/rachat-du-nucleaire-dengie-les-grandes-questions-dun-dossier-explosif-X4ZKM2PKUVC25KI7S233FOBBE4/
+  nature: presse
+  lecture: partiel
+libre-engie-provisions:
+  titre: Les milliards des provisions nucléaires au cœur de la bataille entre Engie et le gouvernement
+  editeur: La Libre, 11 décembre 2026
+  url: https://www.lalibre.be/economie/conjoncture/2026/12/11/les-milliards-des-provisions-nucleaires-au-coeur-de-la-bataille-entre-engie-et-le-gouvernement-RDWCT6QI4RGHHFLJZGUHQ5PP3A/
+  nature: presse
+  lecture: repris
+libre-engie-dec:
+  titre: Le gouvernement et Engie conviennent d'une nouvelle date butoir
+  editeur: La Libre, 12 décembre 2026
+  url: https://www.lalibre.be/economie/conjoncture/2026/12/12/prolongation-du-nucleaire-le-gouvernement-et-engie-conviennent-dune-nouvelle-date-butoir-2ZYJMVWJBZFFDDQ6I6PBGULEX4/
+  nature: presse
+  lecture: relu
+rtbf-ipolice:
+  titre: Rapport cinglant sur i-Police, les dépenses totales estimées à 139 millions par la Cour des comptes
+  editeur: RTBF, 29 octobre 2026
+  url: https://www.rtbf.be/article/rapport-cinglant-sur-i-police-les-depenses-totales-estimees-a-139-millions-par-la-cour-des-comptes-11807904
+  nature: presse
+  lecture: relu
+itdaily-ipolice:
+  titre: I-Police, Court of Audit report
+  editeur: ITdaily
+  url: https://itdaily.com/blogs/business/i-police-court-of-audit-report/
+  nature: presse
+  lecture: relu
+dh-verlinden:
+  titre: Annelies Verlinden auditionnée comme suspecte dans le dossier i-Police
+  editeur: La DH, 17 décembre 2026
+  url: https://www.dhnet.be/actu/2026/12/17/annelies-verlinden-auditionnee-comme-suspecte-par-le-parquet-general-ce-jeudi-dans-le-cadre-du-dossier-i-police-JOZI7BHGZ5ASDC6CSQDWFRWN3Q/
+  nature: presse
+  lecture: partiel
+mancho-verlinden:
+  titre: "Annelies Verlinden, audition dans le dossier i-Police : ce que l'on sait (en néerlandais)"
+  editeur: Mancho, 18 décembre 2026
+  url: https://mancho.be/2026/12/18/ontslagnemend-minister-van-justitie-annelies-verlinden-twaalf-uur-ondervraagd-door-politie-dit-is-er-bekend/
+  nature: presse
+  lecture: relu

@@ -1,0 +1,41 @@
+---
+layout: page.njk
+permalink: /agir/
+titre: Demander un document à l'État
+chapo: Vous n'avez pas à dire pourquoi vous le voulez, sauf pour un document à caractère personnel. Voici la marche à suivre au niveau fédéral, et une lettre à compléter.
+---
+<section class="bande etapes">
+<ol>
+<li><h2>Écrivez à l'administration</h2><p>Décrivez le document le plus précisément possible. Elle a en principe 30 jours pour répondre, et peut prolonger ce délai de 15 jours.</p></li>
+<li><h2>En cas de refus ou de silence, faites deux envois le même jour</h2><p>Demandez à l'administration de reconsidérer sa décision et, <strong>en même temps</strong>, un avis à la <a href="https://www.documentsadministratifs.be/">commission d'accès</a>. Sans cette simultanéité, la demande est irrecevable. En 2026, <a href="{{ sources['cada-051'].url }}">une demandeuse</a> et <a href="{{ sources['cada-104'].url }}">un avocat</a> l'ont appris à leurs dépens, le second pour un jour d'écart.</p></li>
+<li><h2>Attendez l'avis, puis la décision</h2><p>La commission a 30 jours pour rendre son avis. L'administration a ensuite 15 jours pour revoir sa position. Elle n'est pas obligée de suivre l'avis.</p></li>
+<li><h2>Si le refus persiste</h2><p>Le recours se fait devant le Conseil d'État, dans un délai strict. Consultez un avocat ou une association avant cette étape.</p></li>
+</ol>
+</section>
+<section class="bande lilas" aria-labelledby="titre-lettre">
+<h2 id="titre-lettre">Votre lettre</h2>
+<p>Tout reste dans votre navigateur. Rien n'est envoyé ni enregistré.</p>
+<form id="lettre" data-demandes="{{ demandes | json }}">
+<div class="champs">
+<p class="champ"><label for="sujet">Sujet</label><select id="sujet">{% for d in demandes %}<option value="{{ d.id }}">{{ d.titre }}</option>{% endfor %}<option value="libre">Autre document</option></select></p>
+<p class="champ"><label for="destinataire">Administration</label><input id="destinataire" value="{{ demandes[0].destinataire }}"></p>
+<p class="champ"><label for="documents">Documents demandés</label><textarea id="documents" rows="7">{{ demandes[0].documents }}</textarea></p>
+<p class="champ"><label for="nom">Votre nom et votre adresse postale ou e-mail</label><input id="nom" autocomplete="off"></p>
+</div>
+<div class="apercu">
+<label for="texte-lettre">Texte à envoyer</label>
+<textarea id="texte-lettre" rows="22" readonly></textarea>
+<p><button type="button" class="bouton" id="copier">Copier la lettre</button> <span id="copie" role="status"></span></p>
+</div>
+</form>
+<noscript><p>Le modèle a besoin de JavaScript. Vous pouvez aussi écrire librement, en citant l'article 32 de la Constitution et la loi du 11 avril 1994.</p></noscript>
+</section>
+<section class="bande corps">
+<h2>Avant d'envoyer</h2>
+<ul>
+<li>Les délais ci-dessus sont ceux de la loi fédérale du 11 avril 1994. Les Régions et Communautés ont leurs propres règles.</li>
+<li>Une demande précise se refuse moins facilement qu'une demande large. Demandez un inventaire si vous ne connaissez pas le nom du document.</li>
+<li>Un refus doit être motivé. L'exception invoquée est déjà une information.</li>
+<li>Ce guide n'est pas un avis juridique.</li>
+</ul>
+</section>

@@ -1,0 +1,67 @@
+# statut : texte | coutume | informel
+- nom: Conseil des ministres
+  statut: texte
+  base: Articles 99 et suivants de la Constitution, quinze ministres au plus
+  trace: Ses décisions sont consignées dans des notifications
+  repond: Chaque ministre, devant la Chambre (article 101)
+  source: constitution
+- nom: Cabinets ministériels
+  statut: texte
+  base: Un arrêté royal de 2001 pour les organes stratégiques fédéraux
+  trace: Soumis à la publicité depuis juillet 2024, avec une exception pour la « stratégie politique »
+  repond: Par le ministre dont ils dépendent
+  source: ar-2001
+- nom: Crédits provisoires
+  statut: texte
+  base: Loi du 22 mai 2003, par tranches de quatre mois au maximum
+  trace: Projet de loi public, avec un avis de la Cour des comptes
+  repond: Vote de la Chambre
+  source: credits-2027
+- nom: Affaires courantes
+  statut: coutume
+  base: Aucun texte. C'est une coutume constitutionnelle que le Conseil d'État fait respecter
+  trace: Celle des actes pris
+  repond: Devant le juge, qui a déjà annulé des actes
+  source: cejg-affaires
+- nom: Décision par consensus au Conseil des ministres
+  statut: coutume
+  base: Aucun texte au niveau fédéral
+  trace: Pas de vote, donc pas de décompte
+  repond: Tous les ministres, solidairement
+  source: verdussen
+- nom: Formateur
+  statut: coutume
+  base: Aucun texte. Cité comme exemple de coutume par Marc Verdussen
+  trace: Communiqués du Palais
+  repond: Personne en droit
+  source: verdussen
+- nom: Kern
+  statut: informel
+  base: Aucun texte n'en fixe l'existence ni les fonctions
+  trace: Ni communication systématique, ni procès-verbal archivé
+  repond: Ses membres, mais comme ministres
+  source: crisp-vocabulaire
+- nom: Réunions intercabinets
+  statut: informel
+  base: Aucune trouvée pour la réunion elle-même
+  trace: Aucun registre public trouvé
+  repond: Personne directement
+  source: eraly
+- nom: Conclave budgétaire
+  statut: informel
+  base: La loi fixe des dates de dépôt et de vote du budget, pas cette réunion
+  trace: Le résultat, quand il y en a un
+  repond: Personne en tant que conclave
+  source: precis-budget
+- nom: Présidents de parti comme décideurs
+  statut: informel
+  base: Aucune fonction dans l'exécutif. La Constitution ne cite les partis qu'à l'article 77
+  trace: Leurs déclarations à la presse
+  repond: Devant leur parti, pas devant la Chambre
+  source: article-77
+- nom: Partage des nominations entre partis
+  statut: informel
+  base: La nomination suit un acte officiel. Le partage qui la précède n'en a pas
+  trace: Fuites et annonces dans la presse
+  repond: Le ministre qui signe
+  source: rtbf-nominations

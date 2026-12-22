@@ -1,0 +1,24 @@
+# lieu : institution (Constitution ou loi) | dehors (aucun texte ne l'organise)
+- { date: 2024-07-15, lieu: institution, ou: Moniteur belge, texte: "La loi du 12 mai 2024 entre en vigueur. Les cabinets fédéraux deviennent soumis à la publicité, avec une exception pour la « stratégie politique ».", source: loi-2024, theme: secret }
+- { date: 2025-02-18, lieu: institution, ou: Cour d'appel de Bruxelles, texte: "L'État est condamné sous astreinte pour la surpopulation des prisons bruxelloises.", source: hugon-prisons, theme: justice }
+- { date: 2025-03-27, lieu: institution, ou: Cour d'appel de Mons, texte: "Même condamnation pour la prison de Mons, avec un plafond de 50 millions d'euros.", source: hugon-prisons, theme: justice }
+- { date: 2025-11-21, lieu: institution, ou: Conseil de l'Europe, texte: "Le GRECO adopte son bilan : 8 recommandations sur 22 sont mises en œuvre.", source: greco-2025, theme: secret }
+- { date: 2025-12-24, lieu: dehors, ou: Accord entre partis, texte: "La RTBF révèle le partage des présidences et directions d'entreprises publiques entre les cinq partis.", source: rtbf-nominations, theme: gouvernement }
+- { date: 2026-03-19, lieu: institution, ou: Chambre, texte: "La Chambre vote le budget 2026, près de trois mois après le début de l'année.", source: rtbf-budget-2026, theme: budget }
+- { date: 2026-04-04, lieu: dehors, ou: Réseau social X, texte: "La presse commente l'annonce, par le président du MR, du candidat de son parti à la présidence de la SFPIM.", source: guberna-sfpim, theme: gouvernement }
+- { date: 2026-04-09, lieu: institution, ou: Cour européenne des droits de l'homme, texte: "La Belgique est condamnée pour des demandeurs d'asile laissés à la rue malgré des jugements.", source: cedh-mv, theme: justice }
+- { date: 2026-04-22, lieu: institution, ou: Chambre, texte: "La ministre de l'Asile déclare qu'elle ne paiera pas les astreintes.", source: myria-2026, theme: justice }
+- { date: 2026-07-06, lieu: institution, ou: Comité de monitoring, texte: "L'effort budgétaire nécessaire d'ici 2029 est évalué à 7,7 milliards d'euros. Quelques jours plus tard, le kern vise 10 milliards.", source: rtbf-crise, theme: budget }
+- { date: 2026-10-13, lieu: institution, ou: Chambre, texte: "La déclaration de rentrée du Premier ministre est reportée. Aucun élu de la majorité ne prend la parole.", source: libre-1013, theme: budget, cle: true }
+- { date: 2026-10-29, lieu: institution, ou: Cour des comptes, texte: "L'audit sur i-Police est rendu public : 139,4 millions d'euros dépensés.", source: rtbf-ipolice, theme: justice }
+- { date: 2026-11-01, lieu: dehors, ou: Kern, texte: "Le kern se sépare sans accord. Le lendemain, Bart De Wever présente sa démission au Roi.", source: rtbf-crise, theme: budget, cle: true }
+- { date: 2026-11-06, lieu: institution, ou: Palais royal, texte: "Le Roi refuse la démission, après avoir obtenu des cinq présidents de parti un engagement à faire des concessions.", source: rtbf-crise, theme: gouvernement, cle: true }
+- { date: 2026-11-23, lieu: dehors, ou: Kern, texte: "Nouvel échec du kern. Le Premier ministre convoque les présidents des cinq partis.", source: 21news-kern, theme: budget, cle: true }
+- { date: 2026-11-25, lieu: institution, ou: Chambre, texte: "Le gouvernement dépose un projet de crédits provisoires pour 2027.", source: credits-2027-projet, theme: budget, cle: true }
+- { date: 2026-12-07, lieu: dehors, ou: Résidence du Lambermont, texte: "Conclave du Premier ministre avec les cinq présidents de parti. Les vice-Premiers ministres attendent.", source: avenir-1207, theme: budget, cle: true }
+- { date: 2026-12-10, lieu: institution, ou: Chambre, texte: "La majorité rate le quorum d'une voix sur une motion protégeant la ministre de la Justice.", source: avenir-1211, theme: gouvernement, cle: true }
+- { date: 2026-12-12, lieu: dehors, ou: Résidence du Lambermont, texte: "Vers 1 h 45, Conner Rousseau quitte la réunion. Bart De Wever prévient ses vice-Premiers par SMS qu'il va démissionner.", source: rtbf-crise, theme: gouvernement, cle: true }
+- { date: 2026-12-12, lieu: institution, ou: Palais royal, texte: "Le Roi accepte la démission. Le gouvernement passe en affaires courantes.", source: rtbf-crise, theme: gouvernement, cle: true }
+- { date: 2026-12-15, lieu: institution, ou: Chambre, texte: "La majorité écarte les demandes d'entendre le Premier ministre ce jour-là.", source: rtbf-1215, theme: gouvernement, cle: true }
+- { date: 2026-12-17, lieu: institution, ou: Chambre, texte: "Bart De Wever s'explique devant les députés, qui votent trois mois de crédits provisoires.", source: bx1-douziemes, theme: budget, cle: true }
+- { date: 2026-12-21, lieu: dehors, ou: Groupe intercabinets, texte: "Des experts de cabinets doivent se réunir sur la liste des articles de la Constitution à ouvrir à révision.", source: parismatch-1221, theme: gouvernement, cle: true }

@@ -1,0 +1,19 @@
+---
+layout: page.njk
+permalink: /sources/
+titre: Toutes les sources
+chapo: Chaque source porte une mention quand elle n'a pas été relue en entier. Une source non consultée directement ne suffit jamais à établir un fait.
+---
+<section class="bande">
+<p class="champ"><label for="filtre-sources">Filtrer par titre ou éditeur</label><input type="search" id="filtre-sources" data-cible="#liste-sources li" autocomplete="off"></p>
+<div id="liste-sources">
+{% for n in [["officiel", "Documents officiels et juridictions"], ["recherche", "Recherche"], ["presse", "Presse"], ["association", "Partis et associations"]] %}
+<h2>{{ n[1] }}</h2>
+<ul class="sources">
+{% for s in sources | entrees | ou("nature", n[0]) %}
+<li><a href="{{ s.url }}">{{ s.titre }}</a>, {{ s.editeur }}.{% include "lecture.njk" %}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+</div>
+</section>

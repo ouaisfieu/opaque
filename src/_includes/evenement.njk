@@ -1,0 +1,5 @@
+<li class="{{ e.lieu }}" data-theme="{{ e.theme }}" data-lieu="{{ e.lieu }}">
+<time datetime="{{ e.date | dateIso }}">{{ e.date | dateLongue }}</time>
+<strong>{{ e.ou }}</strong>
+<p>{{ e.texte }} <a href="{{ sources[e.source].url }}">{{ sources[e.source].editeur | replace(r/, \d.*$/, "") }}</a></p>
+</li>

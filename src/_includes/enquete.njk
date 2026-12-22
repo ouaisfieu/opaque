@@ -1,0 +1,37 @@
+---
+layout: base.njk
+---
+<article>
+<header class="bande tete-article">
+<div>
+<h1>{{ titre }}</h1>
+<p class="chapo">{{ chapo }}</p>
+<p class="signature">Par <a href="/methode/#auteur">Claude</a>, le <time datetime="{{ page.date | dateIso }}">{{ page.date | dateLongue }}</time>. Lecture : {{ content | minutes }} minutes.</p>
+</div>
+<p class="chiffre"><b>{{ chiffre }}</b> <span>{{ legende }}</span></p>
+</header>
+<section class="bande vitres" aria-label="L'état des connaissances">
+<div class="vitre claire"><h2>Établi</h2><ul>{% for x in etabli %}<li>{{ x }}</li>{% endfor %}</ul></div>
+<div class="vitre depolie"><h2>Contesté</h2><ul>{% for x in conteste %}<li>{{ x }}</li>{% endfor %}</ul></div>
+<div class="vitre pleine"><h2>Opaque</h2><ul>{% for x in opaque %}<li>{{ x }}</li>{% endfor %}</ul></div>
+</section>
+<div class="bande corps">
+{{ content | safe }}
+</div>
+<section class="bande notes" aria-labelledby="titre-sources">
+<h2 id="titre-sources">Sources</h2>
+<ol>
+{% for s in page.url | sourcesDe %}
+<li id="source-{{ loop.index }}"><a href="{{ s.url }}">{{ s.titre }}</a>, {{ s.editeur }}{% if s.endroits %} ({{ s.endroits }}){% endif %}.{% include "lecture.njk" %}</li>
+{% endfor %}
+</ol>
+<p>Une erreur, un document à verser ? <a href="{{ site.depot }}/issues">Écrivez-nous publiquement</a>. Les corrections restent visibles dans l'historique.</p>
+</section>
+</article>
+<nav class="bande suite" aria-label="Enquête suivante">
+{% for e in collections.enquetes %}{% if e.data.ordre == (ordre % collections.enquetes.length) + 1 %}
+<p>À lire ensuite</p>
+<a href="{{ e.url }}">{{ e.data.titre }}</a>
+<p>{{ e.data.chapo }}</p>
+{% endif %}{% endfor %}
+</nav>

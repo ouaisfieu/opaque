@@ -1,0 +1,20 @@
+---
+layout: page.njk
+permalink: /chronologie/
+titre: Où la décision s'est prise
+chapo: De l'entrée en vigueur de la loi sur la publicité à la crise de décembre 2026, chaque étape est placée selon le lieu où elle s'est jouée.
+---
+<section class="bande">
+<fieldset class="filtres" data-filtre="#evenements" data-cle="theme">
+<legend>Sujet</legend>
+{% for f in [["", "Tout"], ["gouvernement", "Gouvernement"], ["budget", "Budget"], ["justice", "Justice"], ["secret", "Transparence"]] %}
+<label><input type="radio" name="theme" id="theme-{{ f[0] or 'tout' }}" value="{{ f[0] }}"{% if not f[0] %} checked{% endif %}>{{ f[1] }}</label>
+{% endfor %}
+</fieldset>
+<div class="frise">
+<div class="couloirs" aria-hidden="true"><span>Dans les institutions</span><span>En dehors</span></div>
+<ol id="evenements">
+{% for e in chronologie %}{% include "evenement.njk" %}{% endfor %}
+</ol>
+</div>
+</section>

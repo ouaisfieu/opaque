@@ -1,0 +1,6 @@
+<section class="frise" aria-label="Du 13 octobre au 21 décembre 2026, où la décision s'est prise">
+<div class="couloirs" aria-hidden="true"><span>Dans les institutions</span><span>En dehors</span></div>
+<ol>
+{% for e in chronologie %}{% if e.cle %}{% include "evenement.njk" %}{% endif %}{% endfor %}
+</ol>
+</section>

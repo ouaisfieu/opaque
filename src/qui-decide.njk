@@ -1,0 +1,33 @@
+---
+layout: page.njk
+permalink: /qui-decide/
+titre: Qui décide, et qui en répond
+chapo: Onze lieux et pratiques du pouvoir fédéral, selon leur base juridique, la trace qu'ils laissent et la personne qui en répond.
+---
+<section class="bande">
+<fieldset class="filtres" data-filtre="#pratiques" data-cle="statut">
+<legend>Base juridique</legend>
+{% for f in [["", "Toutes"], ["texte", "Prévu par un texte"], ["coutume", "Coutume"], ["informel", "Sans aucun texte"]] %}
+<label><input type="radio" name="statut" id="statut-{{ f[0] or 'tout' }}" value="{{ f[0] }}"{% if not f[0] %} checked{% endif %}>{{ f[1] }}</label>
+{% endfor %}
+</fieldset>
+<ul id="pratiques" class="pratiques">
+{% for p in pratiques %}
+<li data-statut="{{ p.statut }}" class="{{ p.statut }}">
+<h2>{{ p.nom }}</h2>
+<p class="statut">{{ { texte: "Prévu par un texte", coutume: "Coutume", informel: "Sans aucun texte" }[p.statut] }}</p>
+<dl>
+<dt>Base</dt><dd>{{ p.base }}</dd>
+<dt>Trace</dt><dd>{{ p.trace }}</dd>
+<dt>Qui en répond</dt><dd>{{ p.repond }}</dd>
+</dl>
+<p><a href="{{ sources[p.source].url }}">{{ sources[p.source].editeur }}</a></p>
+</li>
+{% endfor %}
+</ul>
+</section>
+<section class="bande corps">
+<h2>Pourquoi séparer ces trois cas</h2>
+<p>Une coutume lie le gouvernement, et un juge peut la faire respecter : le Conseil d'État a déjà annulé des actes pris en affaires courantes. Une réunion informelle n'offre pas cette prise. Seul l'acte officiel qui la suit peut être attaqué.</p>
+<p>Le classement est celui de cette enquête. Une ligne « sans aucun texte » veut dire qu'aucun n'a été trouvé, pas que la pratique est interdite.</p>
+</section>

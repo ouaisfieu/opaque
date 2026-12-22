@@ -1,0 +1,4 @@
+{%- if s.lecture == "partiel" %} <span class="lecture">Lu en partie</span>
+{%- elif s.lecture == "repris" %} <span class="lecture">Lu lors de l'enquête préparatoire</span>
+{%- elif s.lecture == "indirect" %} <span class="lecture">Non consulté directement</span>
+{%- endif -%}

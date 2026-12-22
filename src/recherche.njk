@@ -1,0 +1,12 @@
+---
+layout: page.njk
+permalink: /recherche/
+titre: Recherche
+chapo: Cherchez un nom, une institution ou un sujet dans les enquêtes, la chronologie et le tableau des pratiques.
+---
+<section class="bande">
+<p class="champ"><label for="recherche">Votre recherche</label><input type="search" id="recherche" data-index="{{ '/index-recherche.json' | htmlBaseUrl }}" autocomplete="off"></p>
+<p id="bilan" role="status"></p>
+<ul id="resultats" class="resultats"></ul>
+<noscript><p>La recherche a besoin de JavaScript. <a href="/enquetes/">Voir toutes les enquêtes</a>.</p></noscript>
+</section>

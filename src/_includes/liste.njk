@@ -1,0 +1,5 @@
+<ol class="liste">
+{% for e in collections.enquetes %}
+<li><p class="repere"><b>{{ e.data.chiffre }}</b> {{ e.data.legende }}</p><div><h3><a href="{{ e.url }}">{{ e.data.titre }}</a></h3><p>{{ e.data.chapo }}</p></div></li>
+{% endfor %}
+</ol>

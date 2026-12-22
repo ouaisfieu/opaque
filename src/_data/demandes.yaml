@@ -1,0 +1,31 @@
+- id: prisons
+  titre: Les astreintes des prisons
+  destinataire: SPF Justice
+  documents: |
+    1. le montant total des astreintes réclamées à l'État pour la surpopulation carcérale, ventilé par prison ;
+    2. les sommes effectivement payées, avec leur date ;
+    3. l'allocation de base du budget sur laquelle ces dépenses sont ou seraient imputées.
+- id: commission
+  titre: La composition de la commission d'accès
+  destinataire: SPF Intérieur
+  documents: |
+    1. la composition actuelle de la section publicité de la Commission d'accès aux documents administratifs ;
+    2. les arrêtés de nomination ou de prolongation pris depuis le 7 mars 2026.
+- id: engie
+  titre: La lettre d'intention avec Engie
+  destinataire: Cabinet du ministre de l'Énergie
+  documents: |
+    1. la lettre d'intention signée avec Engie le 29 avril 2026 ;
+    2. les estimations du coût du démantèlement utilisées dans la négociation.
+- id: otan
+  titre: Les dépenses reclassées en défense
+  destinataire: Ministère de la Défense
+  documents: |
+    1. l'inventaire des dépenses d'autres départements retenues ou envisagées pour la norme de l'OTAN ;
+    2. le montant retenu pour chacune, par année, de 2025 à 2029.
+- id: niches
+  titre: Les niches fiscales non chiffrées
+  destinataire: SPF Finances
+  documents: |
+    1. la liste des dépenses fiscales de l'inventaire qui ne sont pas chiffrées, avec le motif ;
+    2. la dernière évaluation disponible pour chacune d'elles.

@@ -1,0 +1,15 @@
+---
+permalink: /index-recherche.json
+eleventyExcludeFromCollections: true
+---
+[
+{%- for e in collections.enquetes %}
+{{ { titre: e.data.titre, url: e.url | htmlBaseUrl, genre: "Enquête", texte: e.data.chapo + " " + (e.templateContent | texteBrut) } | json | safe }},
+{%- endfor %}
+{%- for p in pratiques %}
+{{ { titre: p.nom, url: "/qui-decide/" | htmlBaseUrl, genre: "Qui décide", texte: p.base + ". " + p.trace + ". " + p.repond + "." } | json | safe }},
+{%- endfor %}
+{%- for c in chronologie %}
+{{ { titre: (c.date | dateLongue) + ", " + c.ou, url: "/chronologie/" | htmlBaseUrl, genre: "Chronologie", texte: c.texte } | json | safe }}{% if not loop.last %},{% endif %}
+{%- endfor %}
+]

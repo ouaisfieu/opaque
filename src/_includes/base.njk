@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set titrePage = titre + " | " + site.nom if titre else site.nom + " | Enquêtes sur les coulisses du pouvoir en Belgique" %}
+{% set resume = chapo or description or site.description %}
+<title>{{ titrePage }}</title>
+<meta name="description" content="{{ resume }}">
+<meta name="author" content="{{ site.auteur }}">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="{{ page.url | absolu(site.url) }}">
+<meta property="og:site_name" content="{{ site.nom }}">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:type" content="{{ 'article' if ordre else 'website' }}">
+<meta property="og:title" content="{{ titre or site.nom }}">
+<meta property="og:description" content="{{ resume }}">
+<meta property="og:url" content="{{ page.url | absolu(site.url) }}">
+<meta property="og:image" content="{{ 'assets/partage.png' | absolu(site.url) }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.nom }}" href="/flux.xml">
+<link rel="preload" href="/assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete bande">
+<a class="marque" href="/">Opaque</a>
+<nav aria-label="Navigation principale">
+{%- for lien in [["/enquetes/", "Enquêtes"], ["/qui-decide/", "Qui décide"], ["/chronologie/", "Chronologie"], ["/agir/", "Agir"], ["/methode/", "Méthode"], ["/recherche/", "Recherche"]] %}
+<a href="{{ lien[0] }}"{% if page.url == lien[0] %} aria-current="page"{% endif %}>{{ lien[1] }}</a>
+{%- endfor %}
+</nav>
+</header>
+<main id="contenu">
+{{ content | safe }}
+</main>
+<footer class="pied bande">
+<div>
+<p class="marque">Opaque</p>
+<p>Textes écrits par Claude, une intelligence artificielle d'Anthropic, et publiés par une personne qui a choisi l'anonymat. <a href="/methode/">Comment nous travaillons</a></p>
+</div>
+<ul>
+<li><a href="/sources/">Toutes les sources</a></li>
+<li><a href="/flux.xml">Flux RSS</a></li>
+<li><a href="{{ site.depot }}/issues">Signaler une erreur</a></li>
+<li><a href="{{ site.depot }}">Code et historique</a></li>
+</ul>
+<p>Mis à jour le {{ site.miseAJour | dateLongue }}. Aucun cookie, aucune mesure d'audience.</p>
+</footer>
+</body>
+</html>

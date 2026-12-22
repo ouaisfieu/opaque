@@ -1,0 +1,90 @@
+niches:
+  forme: colonnes
+  titre: En cinq ans, 10,5 milliards de plus
+  sousTitre: Total des dépenses fiscales chiffrées dans l'inventaire de l'État, en milliards d'euros
+  unite: milliards €
+  colonne: Année
+  decimales: 1
+  source: inventaire-fiscal
+  endroit: p. 11
+  valeurs:
+    - { nom: "2018", valeur: 28.94 }
+    - { nom: "2019", valeur: 30.55 }
+    - { nom: "2020", valeur: 30.63 }
+    - { nom: "2021", valeur: 32.85 }
+    - { nom: "2022", valeur: 36.92 }
+    - { nom: "2023", valeur: 39.40 }
+niches-impots:
+  forme: barres
+  titre: La TVA pèse plus que tout le reste
+  sousTitre: Dépenses fiscales de 2023 par impôt, en milliards d'euros
+  unite: milliards €
+  colonne: Impôt
+  decimales: 1
+  source: inventaire-fiscal
+  endroit: p. 11
+  valeurs:
+    - { nom: TVA, valeur: 16.198 }
+    - { nom: Impôt des personnes (fédéral), valeur: 9.671 }
+    - { nom: Précompte professionnel, valeur: 4.415 }
+    - { nom: Impôt des sociétés, valeur: 3.809 }
+    - { nom: Accises, valeur: 2.441 }
+    - { nom: Impôt des personnes (régional), valeur: 2.252 }
+    - { nom: Précompte mobilier, valeur: 0.615 }
+fedasil:
+  forme: colonnes
+  titre: Le budget de l'accueil est programmé en chute de 72 %
+  sousTitre: Budget de Fedasil, en millions d'euros. En clair, les années à venir
+  unite: millions €
+  colonne: Année
+  source: myria-2026
+  endroit: § 23
+  valeurs:
+    - { nom: "2024", valeur: 929.166 }
+    - { nom: "2025", valeur: 828.94 }
+    - { nom: "2026", valeur: 702.205 }
+    - { nom: "2027", valeur: 546.298, projection: true }
+    - { nom: "2028", valeur: 372.298, projection: true }
+    - { nom: "2029", valeur: 261.298, projection: true }
+partis:
+  forme: parts
+  total: 100
+  titre: D'où vient l'argent des partis
+  sousTitre: Revenus déclarés de douze partis en 2024, en pourcentage de 108,7 millions d'euros
+  unite: "%"
+  colonne: Origine
+  decimales: 1
+  source: kul-partis
+  valeurs:
+    - { nom: Subventions publiques directes, valeur: 77.0 }
+    - { nom: Contributions des mandataires, valeur: 10.2 }
+    - { nom: Cotisations des membres, valeur: 3.9 }
+    - { nom: Dons, valeur: 1.0 }
+    - { nom: Autres revenus, valeur: 7.9 }
+greco:
+  forme: parts
+  total: 22
+  titre: Quatorze recommandations sur vingt-deux restent en suspens
+  sousTitre: État des recommandations du GRECO à la Belgique, novembre 2025
+  unite: recommandations
+  colonne: État
+  source: greco-2025
+  endroit: § 82-83
+  valeurs:
+    - { nom: Mises en œuvre, valeur: 8 }
+    - { nom: Partiellement, valeur: 10 }
+    - { nom: Non mises en œuvre, valeur: 4 }
+ipolice:
+  forme: barres
+  titre: Où sont passés les 139,4 millions
+  sousTitre: Dépenses i-Police de 2016 à 2025, en millions d'euros
+  unite: millions €
+  colonne: Poste
+  decimales: 1
+  source: itdaily-ipolice
+  valeurs:
+    - { nom: Sopra Steria (licences comprises), valeur: 74.4 }
+    - { nom: Focus@GPI, valeur: 33.0 }
+    - { nom: Consultants, valeur: 20.6 }
+    - { nom: Serveurs et matériel, valeur: 6.6 }
+    - { nom: Support, valeur: 4.8 }

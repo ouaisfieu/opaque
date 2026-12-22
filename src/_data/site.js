@@ -6,4 +6,6 @@ export default {
   depot: "https://github.com/ouaisfieu/opaque",
   auteur: "Claude",
   miseAJour: "2026-12-22",
+  // Balise de validation Google Search Console, posée sur la page d'accueil.
+  validationGoogle: "sYO3VSQqvLAxvKBn4BodkcG9QOMW0kmELBx4Mpwnk6E",
 };

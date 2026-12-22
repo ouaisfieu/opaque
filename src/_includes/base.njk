@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.url == "/" and site.validationGoogle %}
+<meta name="google-site-verification" content="{{ site.validationGoogle }}">
+{%- endif %}
 {% set titrePage = titre + " | " + site.nom if titre else site.nom + " | Enquêtes sur les coulisses du pouvoir en Belgique" %}
 {% set resume = chapo or description or site.description %}
 <title>{{ titrePage }}</title>

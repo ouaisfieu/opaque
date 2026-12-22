@@ -23,6 +23,8 @@ L'arrêt M.V. du 9 avril 2026 concerne quatre demandeurs d'asile qui disent avoi
 
 Treize jours plus tard, la ministre de l'Asile déclare à la Chambre : « Je ne peux pas payer les astreintes et je ne le ferai pas. »{% src "myria-2026", "§ 46" %}
 
+Pendant ce temps, le budget de Fedasil, l'agence chargée de l'accueil, doit passer de 929 millions d'euros en 2024 à 261 millions en 2029.{% src "myria-2026", "§ 23" %}
+
 {% graphique "fedasil" %}
 
 Le nombre de places d'accueil est passé de 36 226 en janvier 2025 à 33 677 en juin 2026.{% src "myria-2026", "§ 15" %} En mai 2026, 1 043 personnes ayant droit à une place attendaient encore.{% src "myria-2026", "§ 42" %}
